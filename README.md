@@ -41,7 +41,7 @@
       <p>A complete brick breaker game in x86 Assembly for DOS: VGA Mode 13h graphics, a custom BMP loader, collision detection, and PC speaker sound.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IdoOzer/QA-Automation">QA-Automation</a></h3>
+      <h3><a href="https://github.com/IdoOzer/Dynamico-QA">QA-Automation</a></h3>
       <p>End-to-end automated QA for a production Discord bot running on 10,000+ servers and hundreds of thousands of users. Drives a real client through every feature.</p>
     </td>
   </tr>
