@@ -63,8 +63,8 @@
       <p>A Windows security-research tool in C# analyzing how Chrome stores and protects saved credentials — Windows DPAPI, AES-GCM decryption, and SQLite parsing — for defensive learning.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IdoOzer/gsshop.db">gsshop.db</a></h3>
-      <p>A simple persistent JSON database for Node.js, published on npm — one of my first published projects, from 2021.</p>
+      <h3><a href="https://github.com/IdoOzer/WiFi-Extender">WiFi Extender</a></h3>
+      <p>An ESP32-S3 WiFi range extender in C++: runs as access point and station at the same time, with a DHCP server and NAPT/NAT routing between the two networks.</p>
     </td>
   </tr>
   <tr>
@@ -75,9 +75,25 @@
       <img src="https://img.shields.io/badge/SQLite-30363d?style=flat" />
     </td>
     <td valign="bottom">
+      <img src="https://img.shields.io/badge/ESP32-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/C%2B%2B-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/WiFi-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/NAT-30363d?style=flat" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IdoOzer/gsshop.db">gsshop.db</a></h3>
+      <p>A simple persistent JSON database for Node.js, published on npm — one of my first published projects, from 2021.</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
+    <td valign="bottom">
       <img src="https://img.shields.io/badge/Node.js-30363d?style=flat" />
       <img src="https://img.shields.io/badge/npm-30363d?style=flat" />
     </td>
+    <td valign="bottom"></td>
   </tr>
 </table>
 
