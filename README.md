@@ -86,14 +86,22 @@
       <h3><a href="https://github.com/IdoOzer/gsshop.db">gsshop.db</a></h3>
       <p>A simple persistent JSON database for Node.js, published on npm — one of my first published projects, from 2021.</p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IdoOzer/BadUSB">BadUSB</a></h3>
+      <p>An ESP32-S3 BadUSB in C++: the board enumerates as a USB HID keyboard and injects keystrokes the moment it's plugged in — a demo of why you should never trust an unknown USB device.</p>
+    </td>
   </tr>
   <tr>
     <td valign="bottom">
       <img src="https://img.shields.io/badge/Node.js-30363d?style=flat" />
       <img src="https://img.shields.io/badge/npm-30363d?style=flat" />
     </td>
-    <td valign="bottom"></td>
+    <td valign="bottom">
+      <img src="https://img.shields.io/badge/ESP32-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/C%2B%2B-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/USB%20HID-30363d?style=flat" />
+      <img src="https://img.shields.io/badge/Security-30363d?style=flat" />
+    </td>
   </tr>
 </table>
 
